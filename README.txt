@@ -11,7 +11,7 @@ STUDENT MANAGEMENT SYSTEM - XAMPP
 
 Admin demo login:
 Email: admin1@gmail.com
-Password: 12345
+
 
 Database setting:
 db.php uses database name student_mgm, MySQL user root and blank password.
